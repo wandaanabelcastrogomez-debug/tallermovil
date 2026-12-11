@@ -1,0 +1,582 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taller Móvil - Reparación de celulares</title>
+    <link rel="stylesheet" href="estilos anabel.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🔧 TALLER <span>MÓVIL</span></div>
+    <p>Aprende. Diagnostica. Repara.</p>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#reparaciones">Reparaciones</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#videos">Videos</a>
+        <a href="#seguridad">Seguridad</a>
+    </nav>
+</header>
+
+<!-- INICIO -->
+<section class="hero" id="inicio">
+    <div>
+        <h1>Aprende a reparar celulares desde cero</h1>
+        <p>
+            Aprende reparación de teléfonos móviles con explicaciones
+            detalladas, guías prácticas y videos educativos.
+        </p>
+        <a href="#cursos" class="boton">Comenzar a aprender</a>
+    </div>
+    <div class="telefono">📱</div>
+</section>
+
+<!-- CURSOS -->
+<section id="cursos">
+    <h2>Mis cursos de reparación</h2>
+
+    <div class="contenedor">
+        <article class="tarjeta">
+            <div>📚</div>
+            <h3>Curso básico</h3>
+            <p>Conoce las partes de un celular y las herramientas de reparación.</p>
+            <a href="#reparaciones">Ver curso</a>
+        </article>
+
+        <article class="tarjeta">
+            <div>🔍</div>
+            <h3>Diagnóstico</h3>
+            <p>Aprende a identificar las fallas más comunes de los teléfonos.</p>
+            <a href="#reparaciones">Ver curso</a>
+        </article>
+
+        <article class="tarjeta">
+            <div>🛠️</div>
+            <h3>Reparación física</h3>
+            <p>Aprende sobre pantallas, baterías, conectores y componentes.</p>
+            <a href="#reparaciones">Ver curso</a>
+        </article>
+
+        <article class="tarjeta">
+            <div>⚡</div>
+            <h3>Electrónica</h3>
+            <p>Introducción al multímetro, circuitos y componentes electrónicos.</p>
+            <a href="#reparaciones">Ver curso</a>
+        </article>
+    </div>
+</section>
+
+<!-- GUIAS DE REPARACION -->
+<section id="reparaciones">
+    <h2>Guías de reparación</h2>
+    <p class="subtitulo">
+        Selecciona una reparación para conocer el procedimiento.
+    </p>
+
+    <div class="buscador">
+        <input type="text" id="buscar" placeholder="Buscar reparación...">
+
+        <select id="categoria">
+            <option value="Todas">Todas las categorías</option>
+            <option value="Diagnóstico">Diagnóstico</option>
+            <option value="Pantalla">Pantalla</option>
+            <option value="Batería">Batería</option>
+            <option value="Carga">Carga</option>
+            <option value="Software">Software</option>
+            <option value="Audio">Audio</option>
+        </select>
+    </div>
+
+    <div id="lista-reparaciones" class="contenedor"></div>
+</section>
+
+<!-- DETALLE DE LAS GUIAS -->
+<section id="detalle" class="detalle oculto">
+    <button id="cerrar">✖ Cerrar guía</button>
+
+    <h2 id="titulo-guia"></h2>
+    <p id="descripcion-guia"></p>
+
+    <h3>Herramientas y materiales</h3>
+    <ul id="herramientas"></ul>
+
+    <h3>Procedimiento paso a paso</h3>
+    <ol id="procedimiento"></ol>
+
+    <h3>Cómo comprobar la reparación</h3>
+    <p id="comprobacion"></p>
+
+    <div class="advertencia">
+        <strong>Importante:</strong>
+        <p id="advertencia"></p>
+    </div>
+</section>
+
+<!-- CATALOGO DE MARCAS -->
+<section id="marcas" class="seccion-videos">
+    <h2>📱 Reparaciones por marcas</h2>
+    <p>Selecciona una marca para conocer sus reparaciones.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <img
+                src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600"
+                alt="Celular Samsung"
+                loading="lazy">
+            <h3>Samsung</h3>
+            <p>Pantallas, baterías, carga y software.</p>
+            <a href="#reparaciones-samsung">Ver reparaciones</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <img
+                src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600"
+                alt="Celular iPhone"
+                loading="lazy">
+            <h3>iPhone</h3>
+            <p>Pantallas, baterías, cámaras y audio.</p>
+            <a href="#reparaciones-iphone">Ver reparaciones</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <img
+                src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+                alt="Celular Xiaomi"
+                loading="lazy">
+            <h3>Xiaomi</h3>
+            <p>Pantallas, carga y problemas de sistema.</p>
+            <a href="#reparaciones-xiaomi">Ver reparaciones</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <img
+                src="https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600"
+                alt="Celular Motorola"
+                loading="lazy">
+            <h3>Motorola</h3>
+            <p>Baterías, pantallas y reparaciones.</p>
+            <a href="#reparaciones-motorola">Ver reparaciones</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- REPARACIONES SAMSUNG -->
+<section id="reparaciones-samsung" class="seccion-videos">
+    <h2>🔧 Reparaciones Samsung</h2>
+    <p>Aprende a diagnosticar problemas de celulares Samsung.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <h3>📱 Cambio de pantalla</h3>
+            <p>Diagnóstico de pantallas rotas y sin imagen.</p>
+            <a href="https://www.youtube.com/results?search_query=cambiar+pantalla+samsung+galaxy"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔋 Cambio de batería</h3>
+            <p>Diagnóstico de baterías deterioradas.</p>
+            <a href="https://www.youtube.com/results?search_query=cambiar+bateria+samsung+galaxy"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔌 Centro de carga</h3>
+            <p>Problemas de carga y conectores.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+centro+carga+samsung"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>⚙️ Software</h3>
+            <p>Problemas del sistema operativo.</p>
+            <a href="https://www.youtube.com/results?search_query=solucionar+problemas+software+samsung"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔊 Audio</h3>
+            <p>Diagnóstico de altavoces y micrófonos.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+audio+samsung+galaxy"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- REPARACIONES IPHONE -->
+<section id="reparaciones-iphone" class="seccion-videos">
+    <h2>🍎 Reparaciones iPhone</h2>
+    <p>Aprende a identificar problemas frecuentes de los teléfonos iPhone.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <h3>📱 Pantalla</h3>
+            <p>Diagnóstico de pantalla y táctil.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+pantalla+iphone"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔋 Batería</h3>
+            <p>Problemas de duración y rendimiento.</p>
+            <a href="https://www.youtube.com/results?search_query=cambio+bateria+iphone"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔌 Centro de carga</h3>
+            <p>Diagnóstico de problemas de carga.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+centro+carga+iphone"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>📷 Cámara</h3>
+            <p>Problemas de enfoque, imagen y cámara.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+camara+iphone"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔊 Audio</h3>
+            <p>Diagnóstico de micrófono y altavoz.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+audio+iphone"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- REPARACIONES XIAOMI -->
+<section id="reparaciones-xiaomi" class="seccion-videos">
+    <h2>📱 Reparaciones Xiaomi</h2>
+    <p>Aprende a diagnosticar y reconocer fallas comunes de Xiaomi y Redmi.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <h3>📱 Pantalla</h3>
+            <p>Problemas de imagen y táctil.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+pantalla+xiaomi+redmi"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔋 Batería</h3>
+            <p>Diagnóstico de batería.</p>
+            <a href="https://www.youtube.com/results?search_query=cambiar+bateria+xiaomi"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔌 Carga</h3>
+            <p>Problemas del puerto de carga.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+carga+xiaomi"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>⚙️ Software</h3>
+            <p>Problemas del sistema y aplicaciones.</p>
+            <a href="https://www.youtube.com/results?search_query=solucionar+problemas+software+xiaomi"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔊 Audio</h3>
+            <p>Problemas de sonido y micrófono.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+audio+xiaomi"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- REPARACIONES MOTOROLA -->
+<section id="reparaciones-motorola" class="seccion-videos">
+    <h2>📱 Reparaciones Motorola</h2>
+    <p>Conoce las reparaciones frecuentes de los celulares Motorola.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <h3>📱 Pantalla</h3>
+            <p>Diagnóstico de pantallas dañadas.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+pantalla+motorola"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔋 Batería</h3>
+            <p>Problemas de batería y autonomía.</p>
+            <a href="https://www.youtube.com/results?search_query=cambio+bateria+motorola"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔌 Centro de carga</h3>
+            <p>Diagnóstico de conectores de carga.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+centro+carga+motorola"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>⚙️ Software</h3>
+            <p>Problemas de sistema y funcionamiento.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+software+motorola"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>🔊 Audio</h3>
+            <p>Diagnóstico de altavoz y micrófono.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+audio+motorola"
+               target="_blank" rel="noopener noreferrer">Ver tutoriales</a>
+        </article>
+
+    </div>
+</section>
+
+<!-- CENTRO DE VIDEOS -->
+<section id="videos" class="seccion-videos">
+    <h2>🎥 Centro de videos y tutoriales</h2>
+    <p>Aprende reparación de celulares paso a paso.</p>
+
+    <h3>🔧 Aprende a realizar reparaciones</h3>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <h3>1. Cambio de pantalla</h3>
+            <img src="https://smahospital.jp/content/uploads/sites/42/2026/03/watermarked-bcf82574-7f56-44b1-af74-3539c986d317.jpg"
+                 alt="Reparación de pantalla" loading="lazy">
+            <p>Aprende sobre diagnóstico y sustitución de pantallas.</p>
+            <a href="https://www.youtube.com/results?search_query=como+cambiar+pantalla+celular+paso+a+paso"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>2. Cambio de batería</h3>
+            <img src="https://abcdn.no/bytt/cms/articles/mnhwcr61-0000-min.jpg"
+                 alt="Cambio de batería" loading="lazy">
+            <p>Conoce el diagnóstico de baterías.</p>
+            <a href="https://www.youtube.com/results?search_query=como+cambiar+bateria+celular"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>3. Centro de carga</h3>
+            <img src="https://tms.realme-services.ru/_content/content/69ece1e13c939-411f3afcaec993075ec4936205b32050.webp"
+                 alt="Reparación de centro de carga" loading="lazy">
+            <p>Aprende a revisar problemas de carga.</p>
+            <a href="https://www.youtube.com/results?search_query=reparar+centro+de+carga+celular"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>4. Problemas de sonido</h3>
+            <img src="https://p-repair.nl/cdn/shop/files/iPhone_Reparaties.jpg?v=1661158700&width=1500"
+                 alt="Reparación de audio" loading="lazy">
+            <p>Aprende a revisar altavoz y micrófono.</p>
+            <a href="https://www.youtube.com/results?search_query=reparacion+audio+celular+altavoz+microfono"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>5. Problemas de software</h3>
+            <img src="https://www.palser.com/imgs/productos/productos35_31707.jpg"
+                 alt="Teléfono inteligente" loading="lazy">
+            <p>Aprende a diagnosticar fallos de software.</p>
+            <a href="https://www.youtube.com/results?search_query=solucionar+problemas+software+celulares"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+        <article class="tarjeta-video">
+            <h3>6. Diagnóstico de celulares</h3>
+            <img src="https://gcs.tripi.vn/public-tripi/tripi-feed/img/474648mtT/trung-tam-sua-chua-dien-thoai-tot-nhat-ha-noi-1260186.jpg"
+                 alt="Diagnóstico de teléfonos" loading="lazy">
+            <p>Aprende a identificar fallas antes de reparar.</p>
+            <a href="https://www.youtube.com/results?search_query=curso+diagnostico+celulares+principiantes"
+               target="_blank" rel="noopener noreferrer">▶ Ver tutorial</a>
+        </article>
+
+    </div>
+</section>
+
+<section id="herramientas" class="seccion-videos">
+
+    <h2>🔧 Herramientas para Reparar Celulares</h2>
+    <p>Conoce las herramientas utilizadas por los técnicos profesionales.</p>
+
+    <div class="contenedor-videos">
+
+        <article class="tarjeta-video">
+            <img src="https://a.allegroimg.com/original/117ada/6d886d524f7899483753f6edbc3f/Zestaw-narzedzi-do-naprawy-telefonu-laptopa-konsoli-okularow-precyzyjnych" alt="Juego de destornilladores de precisión">
+            <h3>Destornilladores de precisión</h3>
+            <p>Se utilizan para quitar y colocar los pequeños tornillos de los teléfonos.</p>
+            <p><strong>Precio aproximado:</strong> RD$300 - RD$1,200</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://www.switchelectronics.co.uk/cdn/shop/files/d181965e-39e9-4078-abec-ba45cc948c66_8356873e-ac4d-47a3-bc2f-8c9833849c83_700x700.jpg?v=1769637645" alt="Estación de soldadura">
+            <h3>Estación de soldadura</h3>
+            <p>Permite realizar trabajos de soldadura en componentes electrónicos.</p>
+            <p><strong>Precio aproximado:</strong> RD$2,500 - RD$8,000</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://ueeshop.ly200-cdn.com/u_file/UPBC/UPBC659/2505/30/products/O1CN01BHMNsI2Ca19RghgjV2115548489-0-cib.jpg?x-oss-process=image%2Fformat%2Cwebp%2Fquality%2Cq_100%2Fresize%2Cm_lfit%2Ch_1000%2Cw_1000" alt="Estación de aire caliente">
+            <h3>Pistola de calor</h3>
+            <p>Se utiliza para ablandar adhesivos al desmontar pantallas y tapas.</p>
+            <p><strong>Precio aproximado:</strong> RD$1,500 - RD$4,000</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://gw.alicdn.com/imgextra/O1CN01JMHI3B1QPqcI7vbjs_%21%216000000001969-0-yinhe.jpg_540x540q90.jpg" alt="Multímetro digital">
+            <h3>Multímetro digital</h3>
+            <p>Sirve para medir voltaje, resistencia y continuidad.</p>
+            <p><strong>Precio aproximado:</strong> RD$500 - RD$2,500</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://static.rapidonline.com/catalogueimages/product/50/33/s50-3388p02wc.jpg" alt="Pinzas de precisión">
+            <h3>Pinzas de precisión</h3>
+            <p>Ayudan a sujetar y manipular piezas pequeñas.</p>
+            <p><strong>Precio aproximado:</strong> RD$150 - RD$600</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://image.pushauction.com/0/0/5ad93222-3d50-4232-bbeb-b86e05558afd/adfcaa88-5cd7-45ea-86b9-f7bf9c3f6560.jpg" alt="Ventosa para pantallas">
+            <h3>Ventosa para pantallas</h3>
+            <p>Ayuda a levantar pantallas y tapas que utilizan adhesivo.</p>
+            <p><strong>Precio aproximado:</strong> RD$150 - RD$500</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://cdn.subtel.be/919725-cellonic-universal-lg-iphone-15-all-3.jpg?class=pdpmain" alt="Espátulas de apertura">
+            <h3>Espátulas de apertura</h3>
+            <p>Se utilizan para separar cuidadosamente las piezas del celular.</p>
+            <p><strong>Precio aproximado:</strong> RD$100 - RD$400</p>
+        </article>
+
+        <article class="tarjeta-video">
+            <img src="https://cpix.fr/26544-large_default/tapis-reparation-isolation-thermique.jpg" alt="Tapete antiestático">
+            <h3>Tapete antiestático</h3>
+            <p>Ayuda a proteger los componentes electrónicos contra descargas electrostáticas.</p>
+            <p><strong>Precio aproximado:</strong> RD$500 - RD$1,500</p>
+        </article>
+
+    </div>
+</section>
+
+
+<section id="repuestos" class="seccion-videos">
+
+    <h2>📱 Catálogo de Repuestos para Celulares</h2>
+    <p>Conoce los repuestos más utilizados en la reparación de teléfonos móviles.</p>
+
+    <div class="contenedor-videos">
+
+        <!-- PANTALLA -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=PANTALLA+LCD" alt="Pantalla LCD para celular">
+            <h3>📱 Pantallas LCD y OLED</h3>
+            <p>Son las piezas encargadas de mostrar las imágenes y permitir la interacción táctil del teléfono.</p>
+            <p><strong>Precio aproximado:</strong> RD$1,000 - RD$5,000</p>
+        </article>
+
+        <!-- BATERIA -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=BATERIA+CELULAR" alt="Batería para celular">
+            <h3>🔋 Baterías</h3>
+            <p>Almacenan la energía necesaria para que el teléfono funcione.</p>
+            <p><strong>Precio aproximado:</strong> RD$500 - RD$2,500</p>
+        </article>
+
+        <!-- CENTRO DE CARGA -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=CENTRO+DE+CARGA" alt="Centro de carga USB para celular">
+            <h3>🔌 Centros de carga</h3>
+            <p>Permiten conectar el cargador y suministrar energía al teléfono.</p>
+            <p><strong>Precio aproximado:</strong> RD$300 - RD$1,500</p>
+        </article>
+
+        <!-- CAMARA -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=CAMARA+MOVIL" alt="Módulo de cámara para celular">
+            <h3>📷 Cámaras</h3>
+            <p>Son los módulos que permiten tomar fotografías y grabar videos.</p>
+            <p><strong>Precio aproximado:</strong> RD$500 - RD$3,000</p>
+        </article>
+
+        <!-- ALTAVOZ -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=ALTAVOZ+INTERNO" alt="Altavoz interno para celular">
+            <h3>🔊 Altavoces</h3>
+            <p>Permiten escuchar música, llamadas y sonidos del dispositivo.</p>
+            <p><strong>Precio aproximado:</strong> RD$250 - RD$1,200</p>
+        </article>
+
+        <!-- MICROFONO -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=MICROFONO+MOVIL" alt="Micrófono interno para celular">
+            <h3>🎤 Micrófonos</h3>
+            <p>Capturan la voz durante llamadas y grabaciones.</p>
+            <p><strong>Precio aproximado:</strong> RD$200 - RD$900</p>
+        </article>
+
+        <!-- FLEX -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=FLEX+ENCENDIDO" alt="Cable flex de encendido">
+            <h3>⚡ Flex de encendido</h3>
+            <p>Conecta el botón de encendido con la placa electrónica del celular.</p>
+            <p><strong>Precio aproximado:</strong> RD$250 - RD$1,000</p>
+        </article>
+
+        <!-- BOTONES -->
+        <article class="tarjeta-video">
+            <img src="https://placehold.co/600x400/172b40/ffffff?text=BOTONES+Y+CONECTORES" alt="Botones y conectores para celular">
+            <h3>🔩 Botones y conectores</h3>
+            <p>Permiten controlar funciones y conectar accesorios al teléfono.</p>
+            <p><strong>Precio aproximado:</strong> RD$200 - RD$1,000</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- SEGURIDAD -->
+<section id="seguridad" class="seguridad">
+    <h2>Seguridad en el taller</h2>
+
+    <ul>
+        <li>Apaga y desconecta el teléfono antes de intervenirlo.</li>
+        <li>Utiliza herramientas adecuadas y protección ocular.</li>
+        <li>Nunca perfores, dobles ni calientes una batería.</li>
+        <li>No cargues una batería hinchada o dañada.</li>
+        <li>No utilices fuego ni calor improvisado.</li>
+        <li>Protege los datos del cliente y pide autorización antes de borrar información.</li>
+        <li>La microsoldadura requiere capacitación y equipo especializado.</li>
+    </ul>
+</section>
+
+<!-- PIE DE PAGINA -->
+<footer>
+    <h3>🔧 TALLER MÓVIL</h3>
+    <p>Tu escuela de aprendizaje de reparación de celulares.</p>
+    <small>Contenido educativo. Consulta siempre el manual del modelo específico.</small>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
